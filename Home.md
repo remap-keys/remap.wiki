@@ -1,1 +1,1 @@
-Welcome to the remap wiki!
+- [Release Notes](https://github.com/remap-keys/remap/wiki/Release-notes)
