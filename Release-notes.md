@@ -1,3 +1,7 @@
+# 2021/03/25
+## Features
+- [#418](https://github.com/remap-keys/remap/issues/418) Share key mappings.
+
 # 2021/03/24
 ## Features
 - [#410](https://github.com/remap-keys/remap/issues/410) Show BMP keycodes' category when connected BLE Micro Pro.
