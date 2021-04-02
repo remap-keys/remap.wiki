@@ -1,3 +1,6 @@
+# 2021/04/02
+## Features
+- [#347](https://github.com/remap-keys/remap/issues/347) Test Matrix. (Thanks, [@rtitmuss](https://github.com/rtitmuss)!).
 # 2021/03/25
 ## Features
 - [#418](https://github.com/remap-keys/remap/issues/418) Share key mappings.
