@@ -1,6 +1,7 @@
 # 2021/04/05
 ## Features
 - [#437](https://github.com/remap-keys/remap/issues/437) Follow key code values for LED controls and add key codes for Combo feature.
+- [#320](https://github.com/remap-keys/remap/issues/320) Reset to default keymap.
 # 2021/04/02
 ## Features
 - [#347](https://github.com/remap-keys/remap/issues/347) Test Matrix. (Thanks, [@rtitmuss](https://github.com/rtitmuss)!).
