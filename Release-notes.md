@@ -1,3 +1,6 @@
+# 2021/04/07
+## Features
+- [#440](https://github.com/remap-keys/remap/issues/440) MIDI key code support.
 # 2021/04/05
 ## Features
 - [#437](https://github.com/remap-keys/remap/issues/437) Follow key code values for LED controls and add key codes for Combo feature.
