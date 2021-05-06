@@ -1,3 +1,6 @@
+# 2021/05/07
+## Features
+- [#221](https://github.com/remap-keys/remap/issues/221) Keep the setting of the layout option.
 # 2021/04/07
 ## Features
 - [#440](https://github.com/remap-keys/remap/issues/440) MIDI key code support.
