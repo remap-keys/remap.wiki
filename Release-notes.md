@@ -1,6 +1,9 @@
+# 2021/08/03
+## Features
+- [#525](https://github.com/remap-keys/remap/issues/525) 55 keyboard languages support.
 # 2021/07/28
 ## Features
-- [#445](https://github.com/remap-keys/remap/issues/445) Keyboard Catalog 
+- [#445](https://github.com/remap-keys/remap/issues/445) Keyboard Catalog.
 # 2021/05/07
 ## Features
 - [#221](https://github.com/remap-keys/remap/issues/221) Keep the setting of the layout option.
