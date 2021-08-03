@@ -1,3 +1,6 @@
+# 2021/07/28
+## Features
+- [#445](https://github.com/remap-keys/remap/issues/445) Keyboard Catalog 
 # 2021/05/07
 ## Features
 - [#221](https://github.com/remap-keys/remap/issues/221) Keep the setting of the layout option.
