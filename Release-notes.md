@@ -1,3 +1,9 @@
+# 2021/08/10
+## Features
+- [#547](https://github.com/remap-keys/remap/issues/547) Support multiple languages for a description for each keyboard catalog.
+# 2021/07/31
+## Features
+- [#542](https://github.com/remap-keys/remap/issues/542) Tweet Button on each catalog page.
 # 2021/08/03
 ## Features
 - [#525](https://github.com/remap-keys/remap/issues/525) 55 keyboard languages support.
