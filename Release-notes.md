@@ -1,3 +1,6 @@
+# 2021/08/11
+## Features
+- [#546](https://github.com/remap-keys/remap/issues/546) Support multiple images for each keyboard catalog page.
 # 2021/08/10
 ## Features
 - [#547](https://github.com/remap-keys/remap/issues/547) Support multiple languages for a description for each keyboard catalog.
