@@ -1,3 +1,6 @@
+# 2021/08/13
+## Features
+- [#545](https://github.com/remap-keys/remap/issues/545) Show a list of keyboards same author was registered.
 # 2021/08/11
 ## Features
 - [#546](https://github.com/remap-keys/remap/issues/546) Support multiple images for each keyboard catalog page.
