@@ -1,3 +1,6 @@
+# 2021/08/19
+## Features
+- [#566](https://github.com/remap-keys/remap/issues/566) Search keycodes.
 # 2021/08/13
 ## Features
 - [#545](https://github.com/remap-keys/remap/issues/545) Show a list of keyboards same author was registered.
