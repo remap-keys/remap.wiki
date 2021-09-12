@@ -1,3 +1,6 @@
+# 2021/09/12
+## Features
+- [#591](https://github.com/remap-keys/remap/issues/591) Support Macro feature.
 # 2021/08/19
 ## Features
 - [#566](https://github.com/remap-keys/remap/issues/566) Search keycodes.
