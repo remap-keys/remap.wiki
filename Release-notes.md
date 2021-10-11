@@ -1,3 +1,6 @@
+# 2021/10/11
+## Features
+- [#647](https://github.com/remap-keys/remap/issues/647) Firmware Hosting.
 # 2021/09/12
 ## Features
 - [#591](https://github.com/remap-keys/remap/issues/591) Support Macro feature.
